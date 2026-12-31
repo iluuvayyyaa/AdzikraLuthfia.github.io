@@ -10,8 +10,8 @@ Berikut kumpulan notebook Python (Jupyter/Google Colab) yang memuat alur logika,
 - **[M8 - For Loop](https://github.com/iluuvayyyaa/M8-ForLoop)** — Logika perulangan terstruktur.
 
 ## Analisis Statistik (Minitab)
-- **Studi Kasus / Praktikum Statistik** — Analisis data menggunakan Minitab mulai dari input data dan penkonversian grafik berdasarkan kasus penelitian kedatangan pelanggan di tempat kantin pusat ITS.
-**M3 — Distribusi Diskrit
+- **Studi Kasus / Praktikum Statistik** — Analisis data menggunakan Minitab mulai dari input data dan pengonversian grafik berdasarkan kasus penelitian kedatangan pelanggan di tempat kantin pusat ITS.
+- **M3 — Distribusi Diskrit**
   - [Project Minitab (.mpx)](https://drive.google.com/file/d/1P5rAA40FDx8DifYIq9tSB-fZHOlvtFnf/view?usp=drivesdk)
 
 ## Tools yang Digunakan
